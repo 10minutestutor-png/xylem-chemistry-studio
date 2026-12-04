@@ -1,6 +1,6 @@
 
 /* ==========================================
-   XYLEM NADAPURAM
+   Lumera 360
    CHEMISTRY STUDIO V2.0
    ADVANCED WHITEBOARD ENGINE
 ========================================== */
@@ -569,7 +569,7 @@ window.Whiteboard = (() => {
             link.href = url;
 
             link.download =
-                "Xylem-Metals-Notes-"
+                "Lumera 360-Metals-Notes-"
                 + currentKey + "-"
                 + Date.now() + ".png";
 
@@ -671,7 +671,7 @@ window.Whiteboard = (() => {
 
     loadScene("0");
 
-    console.log("Xylem Whiteboard V2.0 Ready");
+    console.log("Lumera 360 Whiteboard V2.0 Ready");
 
     return {
 

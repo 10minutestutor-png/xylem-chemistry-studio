@@ -1,6 +1,6 @@
 
 /* ==========================================
-   XYLEM NADAPURAM CHEMISTRY STUDIO
+   Lumera 360 CHEMISTRY STUDIO
    CHAPTER 05 - ELECTROCHEMISTRY
    INTERACTIVE ANIMATION ENGINE
 ========================================== */
@@ -2994,7 +2994,7 @@ const HydrogenLab = (() => {
 
 /* ==========================================
    INTERACTIVE WATER ELECTROLYSIS LAB
-   XYLEM NADAPURAM CHEMISTRY STUDIO
+   Lumera 360 CHEMISTRY STUDIO
 ========================================== */
 
 const WaterElectrolysisLab = (() => {
@@ -3761,7 +3761,7 @@ const WaterElectrolysisLab = (() => {
 
 /* ==========================================
    INTERACTIVE MOLTEN NaCl ELECTROLYSIS LAB
-   XYLEM NADAPURAM CHEMISTRY STUDIO
+   Lumera 360 CHEMISTRY STUDIO
 ========================================== */
 
 const MoltenNaClLab = (() => {
@@ -4542,7 +4542,7 @@ const MoltenNaClLab = (() => {
 
 /* ==========================================
    INTERACTIVE AQUEOUS NaCl ELECTROLYSIS LAB
-   XYLEM NADAPURAM CHEMISTRY STUDIO
+   Lumera 360 CHEMISTRY STUDIO
 ========================================== */
 
 const AqueousNaClLab = (() => {
@@ -5442,7 +5442,7 @@ const AqueousNaClLab = (() => {
 
 /* ==========================================
    INTERACTIVE ELECTROPLATING LAB
-   XYLEM NADAPURAM CHEMISTRY STUDIO
+   Lumera 360 CHEMISTRY STUDIO
 ========================================== */
 
 const ElectroplatingLab = (() => {
@@ -6375,7 +6375,7 @@ const ElectroplatingLab = (() => {
 
 /* ==========================================
    INTERACTIVE LITHIUM-ION BATTERY LAB
-   XYLEM NADAPURAM CHEMISTRY STUDIO
+   Lumera 360 CHEMISTRY STUDIO
 ========================================== */
 
 const LithiumBatteryLab = (() => {
@@ -7300,7 +7300,7 @@ const LithiumBatteryLab = (() => {
 
 /* ==========================================
    INTERACTIVE HYDROGEN FUEL CELL LAB
-   XYLEM NADAPURAM CHEMISTRY STUDIO
+   Lumera 360 CHEMISTRY STUDIO
 ========================================== */
 
 const FuelCellLab = (() => {
@@ -8228,7 +8228,7 @@ const FuelCellLab = (() => {
 
 /* ==========================================
    INTERACTIVE REACTIVITY SERIES
-   XYLEM NADAPURAM CHEMISTRY STUDIO
+   Lumera 360 CHEMISTRY STUDIO
 ========================================== */
 
 const ReactivitySeriesLab = (() => {
@@ -8903,7 +8903,7 @@ const ReactivitySeriesLab = (() => {
 
 /* ==========================================
    PRIMARY AND SECONDARY CELL LAB
-   XYLEM NADAPURAM CHEMISTRY STUDIO
+   Lumera 360 CHEMISTRY STUDIO
 ========================================== */
 
 const BatteryComparisonLab = (() => {
@@ -9934,7 +9934,7 @@ const BatteryComparisonLab = (() => {
 
 /* ==========================================
    INTERACTIVE CHAPTER ASSESSMENT
-   XYLEM NADAPURAM CHEMISTRY STUDIO
+   Lumera 360 CHEMISTRY STUDIO
    CHAPTER 05 - ELECTROCHEMISTRY
 ========================================== */
 
@@ -10583,7 +10583,7 @@ const ElectroAssessmentLab = (() => {
 
                     <small>
 
-                        XYLEM NADAPURAM
+                        Lumera 360
 
                     </small>
 
@@ -11367,7 +11367,7 @@ const ElectroAssessmentLab = (() => {
 
 /* ==========================================
    INTERACTIVE EXTENDED ACTIVITIES
-   XYLEM NADAPURAM CHEMISTRY STUDIO
+   Lumera 360 CHEMISTRY STUDIO
    CHAPTER 05 - ELECTROCHEMISTRY
 ========================================== */
 
@@ -12090,7 +12090,7 @@ const ExtendedActivitiesLab = (() => {
                 border-radius:12px;
                 background:#164e6333">
 
-                <small>XYLEM NADAPURAM</small>
+                <small>Lumera 360</small>
 
                 <h2 style="color:#7dd3fc">
 
@@ -12624,7 +12624,7 @@ const ExtendedActivitiesLab = (() => {
 
                 <p>
 
-                    XYLEM NADAPURAM CHEMISTRY STUDIO
+                    Lumera 360 CHEMISTRY STUDIO
 
                 </p>
 

@@ -1,0 +1,22 @@
+const lessons=[
+['Classical oxidation','Oxidation may involve addition of oxygen or removal of hydrogen.','2Mg + O₂ → 2MgO','Which substance is oxidised?','Mg','MgO','Neither'],
+['Classical reduction','Reduction may involve removal of oxygen or addition of hydrogen.','CuO + H₂ → Cu + H₂O','Which substance is reduced?','CuO','H₂','H₂O'],
+['Electron transfer','Oxidation is loss of electrons; reduction is gain of electrons. Both occur together.','Zn → Zn²⁺ + 2e⁻','Loss of electrons is called','Oxidation','Reduction','Hydration'],
+['Oxidising and reducing agents','The oxidising agent accepts electrons and is reduced. The reducing agent donates electrons and is oxidised.','Zn + Cu²⁺ → Zn²⁺ + Cu','Oxidising agent?','Cu²⁺','Zn','Zn²⁺'],
+['Competitive electron transfer','A more readily oxidised metal can displace ions of a less readily oxidised metal under suitable conditions.','Zn + CuSO₄ → ZnSO₄ + Cu','Metal deposited?','Copper','Zinc','Sulfur'],
+['Oxidation number basics','Free elements have oxidation number zero. A monatomic ion has oxidation number equal to its charge.','Na: 0 → Na⁺: +1','Oxidation number of Cl⁻?','−1','0','+1'],
+['Oxygen exceptions','Oxygen is usually −2, but −1 in peroxides, −½ on average in superoxides and +2 in OF₂.','H₂O₂: O = −1','O in peroxide?','−1','−2','+2'],
+['Hydrogen exceptions','Hydrogen is usually +1, but −1 in metal hydrides. Fluorine is −1 in compounds.','NaH: H = −1','H in NaH?','−1','+1','0'],
+['Oxidation number calculator','The sum of oxidation numbers equals the overall charge. Use the controls to calculate the unknown oxidation number.','n × x + known sum = charge','Mn in MnO₄⁻?','+7','+5','+2'],
+['Recognising redox','An increase in oxidation number indicates oxidation; a decrease indicates reduction.','Fe²⁺ → Fe³⁺ + e⁻','Fe undergoes','Oxidation','Reduction','No change'],
+['Combination reactions','A combination reaction is redox when oxidation numbers change. Not all combination reactions are redox.','C + O₂ → CO₂','Carbon changes from 0 to','+4','−4','0'],
+['Decomposition reactions','Some decomposition reactions involve oxidation and reduction within the reactant.','2KClO₃ → 2KCl + 3O₂','Chlorine changes from +5 to','−1','+7','0'],
+['Displacement reactions','An element replaces another element in a compound through electron transfer.','Zn + 2H⁺ → Zn²⁺ + H₂','Species reduced?','H⁺','Zn','Zn²⁺'],
+['Disproportionation','The same element in one oxidation state is both oxidised and reduced.','2H₂O₂ → 2H₂O + O₂','Oxygen changes from −1 to','−2 and 0','+1 only','−2 only'],
+['Oxidation number method','Identify changes, equalise total increases and decreases, then balance remaining atoms and charge.','Fe²⁺ + MnO₄⁻ → Fe³⁺ + Mn²⁺','Electrons gained by Mn(+7) to Mn(+2)?','5','2','7'],
+['Half-reaction method: acidic medium','Balance atoms other than H and O, then O with H₂O, H with H⁺ and charge with electrons. Equalise electrons and add.','MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O','Electrons on left indicate','Reduction','Oxidation','Neutralisation'],
+['Half-reaction method: basic medium','Balance as in acidic medium, then add OH⁻ to both sides to neutralise H⁺ and cancel excess water.','MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻','Mn final oxidation number?','+4','+2','+7'],
+['Redox titrations','A redox titration uses electron-transfer stoichiometry to determine an unknown concentration. Permanganate can act as its own indicator.','MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O','Fe²⁺ per MnO₄⁻ in acid?','5','1','3'],
+['Redox and electrode processes','Oxidation occurs at the anode and reduction at the cathode. Electrons travel through the external circuit in a galvanic cell.','Zn | Zn²⁺ || Cu²⁺ | Cu','Anode in a Daniell cell?','Zn','Cu','Salt bridge'],
+['Chapter assessment','Review oxidation numbers, agents, reaction types and balancing. Use the practice questions to check your understanding.','Oxidation ↔ Reduction','Total electrons lost and gained must be','Equal','Different','Zero in each half-reaction']
+];
