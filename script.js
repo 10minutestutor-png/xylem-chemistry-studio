@@ -1,6 +1,6 @@
 
 /* ==========================================
-   XYLEM NADAPURAM
+   Lumera 360
    CHEMISTRY STUDIO V2.0
    MAIN APPLICATION ENGINE
 ========================================== */
@@ -251,7 +251,7 @@ function renderIntro(topic) {
         <div class="intro-screen">
 
             <div class="eyebrow">
-                XYLEM NADAPURAM • CHEMISTRY
+                Lumera 360 • CHEMISTRY
             </div>
 
             <div class="eyebrow">
@@ -1223,7 +1223,7 @@ function openBlankBoard() {
         <div class="eyebrow"
              style="opacity:.45">
 
-            XYLEM NADAPURAM • WHITEBOARD
+            Lumera 360 • WHITEBOARD
 
         </div>
 
@@ -1480,7 +1480,7 @@ function initialiseStudio() {
     restoreCurrentInk();
 
     console.log(
-        "Xylem Chemistry Studio V2.0 Ready"
+        "Lumera 360 Chemistry Studio V2.0 Ready"
     );
 
     console.log(
