@@ -1,1 +1,393 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Redox Reactions | Lumera 360 Chemistry Studio</title><style>*{box-sizing:border-box}body{margin:0;background:#080f1c;color:#eef6ff;font:16px system-ui}header,footer{padding:18px 4%;background:#111e30}header{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header strong{margin-right:auto;color:#5eead4}button,a{font:inherit}button,a.home{background:#203b50;color:white;border:1px solid #3c6174;border-radius:9px;padding:10px 15px;cursor:pointer;text-decoration:none}button:hover,button.active{background:#176d70}main{display:grid;grid-template-columns:250px 1fr;gap:20px;padding:20px;max-width:1500px;margin:auto}nav,article,.panel{background:#111e30;border:1px solid #293c55;border-radius:16px;padding:20px}nav button{display:block;width:100%;text-align:left;margin:5px 0;font-size:14px}h1{font-size:clamp(26px,4vw,46px);margin:10px 0}small,label{color:#9fc4d4}p{line-height:1.7}canvas{width:100%;max-height:340px;background:#091525;border-radius:12px}input[type=range]{width:100%;accent-color:#5eead4}.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.panel{margin-top:16px}#answers button{margin:5px}#result{color:#5eead4;font-weight:bold}.bar{height:5px;background:#23394b}.bar i{display:block;height:100%;background:#5eead4}.classroom nav{display:none}.classroom main{grid-template-columns:1fr}.classroom article{font-size:22px}@media(max-width:720px){main{grid-template-columns:1fr;padding:10px}nav{max-height:190px;overflow:auto}article{padding:14px}}</style><header><strong><img class="lumera-symbol" src="../assets/lumera-symbol.png" alt="Lumera 360 logo" width="42" height="42"> Lumera 360 · CLASS XI</strong><a class="home" href="../index.html">Home</a><button id="mode">Classroom mode</button><button id="full">Fullscreen</button></header><main><nav id="topics"></nav><article><small id="meta"></small><div class="bar"><i id="progress"></i></div><h1 id="title"></h1><p id="notes"></p><div id="lab" style="background:#091525;border-radius:12px;padding:24px;text-align:center;min-height:180px"></div><div class="controls" id="controls"></div><p id="readout"></p><div class="panel"><strong id="question"></strong><div id="answers"></div><p id="result" aria-live="polite"></p><button id="prev">← Previous</button> <button id="next">Next →</button></div></article></main><footer>Class XI Chemistry · Redox Reactions · Original study module · Simulations are illustrative, not laboratory measurements.</footer><script src="data.js"></script><script src="app.js"></script></html>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Lumera 360 Chemistry Studio V40 — Redox Reactions</title>
+
+    <link rel="stylesheet" href="style.css?v=40">
+
+<link rel="icon" type="image/png" href="../assets/lumera-favicon.png"><style>.lumera-symbol{width:42px;height:42px;object-fit:contain;background:#fff;border-radius:9px;padding:3px;vertical-align:middle;flex-shrink:0;display:inline-block}.lumera-inline{display:inline-flex;align-items:center;gap:9px;vertical-align:middle;color:inherit}.lumera-tagline{font-size:11px;color:#e9ad36;letter-spacing:.02em}header .lumera-symbol{max-width:42px}header .lumera-inline{margin-inline-end:8px}</style><link rel="stylesheet" href="../assets/premium38.css">
+</head>
+
+<body>
+
+    <!-- TOP HEADER -->
+
+    <header id="appHeader">
+
+        <div class="brand">
+
+            <h1><img class="lumera-symbol" src="../assets/lumera-symbol.png" alt="Lumera 360 logo" width="42" height="42"> Lumera 360</h1>
+
+            <div class="brand-subtitle">
+                INTERACTIVE CHEMISTRY STUDIO
+            </div>
+
+        </div>
+
+        
+<div class="header-actions">
+
+    <button type="button"
+        onclick="window.location.href='../class11.html'">
+    ← Class 11
+</button>
+
+    <button id="menuBtn">
+        ☰ Topics
+    </button>
+
+    <button id="classroomBtn">
+        Classroom Mode
+    </button>
+
+    <button id="toggleToolsBtn"
+            aria-expanded="true">
+        ✎ Hide Tools
+    </button>
+
+    <button id="fullscreenBtn">
+        ⛶ Full Screen
+    </button>
+
+</div>
+
+
+    </header>
+
+
+    <!-- MAIN APPLICATION -->
+
+    <main id="workspace">
+
+        <!-- CHAPTER NAVIGATION -->
+
+        <aside id="sidebar">
+
+            <div class="chapter-label">
+                CLASS XI • UNIT 07
+            </div>
+
+            <h2>REDOX REACTIONS</h2>
+
+            <input
+                type="search"
+                id="topicSearch"
+                placeholder="Search topics..."
+                autocomplete="off">
+
+            <div id="topicList"></div>
+
+            <div class="sidebar-footer">
+                NCERT CHEMISTRY
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN TEACHING AREA -->
+
+        <section id="stage">
+
+            <div id="sceneHeader">
+
+                <span id="sectionLabel">
+                    UNIT 07
+                </span>
+
+                <span id="pageLabel">
+                    Page 235
+                </span>
+
+            </div>
+
+            <div id="sceneContainer">
+
+                <div id="scene">
+
+                    <div class="intro-screen">
+
+                        <div class="eyebrow">
+                            Lumera 360 • CHEMISTRY
+                        </div>
+
+                        <h1 class="metal-title">
+                            REDOX REACTIONS
+                        </h1>
+
+                        <p class="intro-subtitle">
+                            The chemistry of electron transfer
+                        </p>
+
+                        <button id="beginBtn">
+                            Begin Exploration →
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- HANDWRITING LAYER -->
+
+                <canvas id="inkCanvas"></canvas>
+
+                <!-- LASER POINTER -->
+
+                <div id="laserPointer"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TEACHER TOOLBAR -->
+
+        <aside id="toolbar">
+
+            <div class="tool-heading">
+                TEACHING TOOLS
+            </div>
+
+            <button
+                id="pointerBtn"
+                class="tool-btn active"
+                data-tool="pointer">
+
+                ↖ Pointer
+
+            </button>
+
+            <button
+                id="penBtn"
+                class="tool-btn"
+                data-tool="pen">
+
+                ✎ Pen
+
+            </button>
+
+            <button
+                id="highlightBtn"
+                class="tool-btn"
+                data-tool="highlight">
+
+                Highlight
+
+            </button>
+
+            <button
+                id="eraserBtn"
+                class="tool-btn"
+                data-tool="eraser">
+
+                Eraser
+
+            </button>
+
+            <button
+                id="laserBtn"
+                class="tool-btn"
+                data-tool="laser">
+
+                ● Laser
+
+            </button>
+
+
+            <!-- PEN COLOURS -->
+
+            <label for="penColor">
+                PEN COLOUR
+            </label>
+
+            <input
+                type="color"
+                id="penColor"
+                value="#ffffff">
+
+            <div class="colour-palette">
+
+                <button
+                    class="colour-dot"
+                    data-color="#ffffff"
+                    style="background:#ffffff"
+                    aria-label="White">
+                </button>
+
+                <button
+                    class="colour-dot"
+                    data-color="#facc15"
+                    style="background:#facc15"
+                    aria-label="Yellow">
+                </button>
+
+                <button
+                    class="colour-dot"
+                    data-color="#ef4444"
+                    style="background:#ef4444"
+                    aria-label="Red">
+                </button>
+
+                <button
+                    class="colour-dot"
+                    data-color="#4ade80"
+                    style="background:#4ade80"
+                    aria-label="Green">
+                </button>
+
+                <button
+                    class="colour-dot"
+                    data-color="#38bdf8"
+                    style="background:#38bdf8"
+                    aria-label="Blue">
+                </button>
+
+                <button
+                    class="colour-dot"
+                    data-color="#e879f9"
+                    style="background:#e879f9"
+                    aria-label="Purple">
+                </button>
+
+            </div>
+
+
+            <!-- PEN THICKNESS -->
+
+            <label for="penWidth">
+                THICKNESS
+            </label>
+
+            <input
+                type="range"
+                id="penWidth"
+                min="1"
+                max="30"
+                value="4">
+
+            <div class="tool-divider"></div>
+
+
+            <!-- DRAWING CONTROLS -->
+
+            <button id="undoBtn">
+                ↶ Undo
+            </button>
+
+            <button id="redoBtn">
+                ↷ Redo
+            </button>
+
+            <button id="clearBtn">
+                Clear Ink
+            </button>
+
+            <button id="saveBtn">
+                Save Ink
+            </button>
+
+            <button id="blankBtn">
+                Blank Board
+            </button>
+
+            <button id="restoreBtn">
+                Return to Lesson
+            </button>
+
+        </aside>
+
+    </main>
+
+
+    <!-- ANIMATION AND LESSON CONTROLS -->
+
+    <footer id="controlBar">
+
+        <div class="navigation-controls">
+
+            <button id="prevBtn">
+                ◀ Previous
+            </button>
+
+            <button id="playBtn">
+                ▶ Play
+            </button>
+
+            <button id="pauseBtn">
+                Ⅱ Pause
+            </button>
+
+            <button id="resetBtn">
+                ↻ Reset
+            </button>
+
+        </div>
+
+        <div class="speed-control">
+
+            <label for="animationSpeed">
+                Speed
+            </label>
+
+            <select id="animationSpeed">
+
+                <option value="0.5">0.5×</option>
+
+                <option value="1" selected>1×</option>
+
+                <option value="1.5">1.5×</option>
+
+                <option value="2">2×</option>
+
+            </select>
+
+        </div>
+
+        <div class="scene-counter">
+
+            <span id="sceneNumber">01</span>
+
+            /
+
+            <span id="totalScenes">40</span>
+
+        </div>
+
+        <button id="nextBtn" class="primary-btn">
+            Next ▶
+        </button>
+
+    </footer>
+
+
+    <!-- LESSON PROGRESS -->
+
+    <div id="progressTrack">
+
+        <div id="lessonProgress"></div>
+
+    </div>
+
+
+    <!-- APPLICATION MODULES -->
+
+    <script src="data.js?v=40"></script>
+
+    <script src="animations.js?v=40"></script>
+
+
+
+    <script src="whiteboard.js?v=40"></script>
+
+    <script src="script.js?v=40"></script>
+
+</body>
+
+</html>
